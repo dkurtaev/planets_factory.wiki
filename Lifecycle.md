@@ -7,7 +7,7 @@ Target lifecycle statuses:
 | Act|![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)| Use results from Check step for correcting plans. Mark done.
 | Plan| ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)| Make new plans to the future. Think that next lifecycle iteration is a new life of your project.|
 
-Current state: ![](https://img.shields.io/badge/status-check-yellow.svg?style=plastic)
+Current state: ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)
 
 ***
 
@@ -21,4 +21,9 @@ Update: 2016.06.27
 * Terrain manipulations as vertices moving by icosphere normal.  
 Undone due priority of first implementation with vertices colorizer.
 
-### 
+### Plans
+* Experiments with different layout managers for buttons.
+* Saving/Loading model using internal editor file format.
+* Speedup icosphere building (> 3 splits) or add usage with prebuilt mesh.
+* Add icosphere texturing. Find optimal texture packing.
+* Current vertices colorizing by vertex attributes non smooth. Use textures as canvas. 
