@@ -26,6 +26,7 @@ Undone due priority of first implementation with vertices colorizer.
 * Speedup icosphere building (> 3 splits) or add usage with prebuilt mesh.
 * Add icosphere texturing. Find optimal texture packing.
 * Current vertices colorizing by vertex attributes non smooth. Use textures as canvas.
+* ![](https://img.shields.io/badge/-act-orange.svg) Terrain manipulations as vertices moving by icosphere normal.
 
 **Issues:**  
 Texturing, drawing via textures, [#10](/dkurtaev/planets_factory/issues/10).
