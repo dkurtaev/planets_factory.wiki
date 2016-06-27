@@ -6,7 +6,6 @@ Target lifecycle statuses:
 | Check|![](https://img.shields.io/badge/status-check-yellow.svg?style=plastic)| Check what is done, what not. Why is not?|
 | Act|![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)| Use results from Check step for correcting plans. Mark done.
 | Plan| ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)| Make new plans to the future. Think that next lifecycle iteration is a new life of your project.|
-
 Current state: ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)
 
 ***
@@ -26,4 +25,7 @@ Undone due priority of first implementation with vertices colorizer.
 * Saving/Loading model using internal editor file format.
 * Speedup icosphere building (> 3 splits) or add usage with prebuilt mesh.
 * Add icosphere texturing. Find optimal texture packing.
-* Current vertices colorizing by vertex attributes non smooth. Use textures as canvas. 
+* Current vertices colorizing by vertex attributes non smooth. Use textures as canvas.
+
+**Issues:**  
+Texturing, drawing via textures, [#10](/dkurtaev/planets_factory/issues/10).
