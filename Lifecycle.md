@@ -4,7 +4,7 @@ Target lifecycle statuses:
 |----|-----|-----------|
 | Do!|![](https://img.shields.io/badge/status-action-brightgreen.svg?style=plastic)| Writing code without any doubts. Just do it!|
 | Check|![](https://img.shields.io/badge/status-check-yellow.svg?style=plastic)| Check what is done, what not. Why is not?|
-| Act|![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)| Use results from Check step for correcting plans. Mark done.
+| Act|![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)| Use results from Check step for correcting plans.
 | Plan| ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)| Make new plans to the future. Think that next lifecycle iteration is a new life of your project.|
 Current state: ![](https://img.shields.io/badge/status-check-yellow.svg?style=plastic)
 
@@ -36,7 +36,9 @@ Texturing, drawing via textures, [#10](/dkurtaev/planets_factory/issues/10).
 Update: 2016.07.13
 ### What is done
 * Implemented icosphere texturing.
+* Drawing on icosphere via textures.
 
 ### What is not done
 
 ### Plans
+- [ ] Remove drawing artifacts.
