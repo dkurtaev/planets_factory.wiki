@@ -26,8 +26,11 @@ Main editor. For showing and editing model state. Available actions in left top 
 |---|---|---|
 |![planets_view](https://cloud.githubusercontent.com/assets/15741729/16807525/79bf572c-4921-11e6-81df-881e284c8b96.png)|![planets_view_with_grid](https://cloud.githubusercontent.com/assets/15741729/16808186/2184c72e-4924-11e6-9127-18c28c2e1a1b.png)|![planets_view_wo_mesh](https://cloud.githubusercontent.com/assets/15741729/16808252/68828bfc-4924-11e6-816c-152dc51136bb.png)
 
+For moving camera, move your mouse with pressed right button.
 
-
+|   |   |
+|---|---|
+|![](https://cloud.githubusercontent.com/assets/15741729/16809054/8a34e242-4927-11e6-8462-733d5a2eed7e.png)|![](https://cloud.githubusercontent.com/assets/15741729/16809079/9e566458-4927-11e6-86ce-8e8f76adfaac.png)|
 
 
 
