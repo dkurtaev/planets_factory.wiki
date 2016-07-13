@@ -51,3 +51,4 @@ Current stack-type actions view allows freeze this activity until is not a lot o
 - [ ] ![](https://img.shields.io/badge/-act-orange.svg) Speedup icosphere building (> 3 splits) or add usage with prebuilt mesh.
 - [ ] Remove drawing artifacts.
 - [ ] Experiments with camera. Try change "look at" point when camera nearer/farther to planet.
+- [ ] Speedup drawing on large textures (starts from 1024x512).
