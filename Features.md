@@ -6,15 +6,28 @@ For picking color of drawing.
 
 ![palette_view](https://cloud.githubusercontent.com/assets/15741729/16807998/54cdb9ac-4923-11e6-9ccf-d69e86319d5f.png)
 
+#### Brush size slider.
+For changing size of drawing brush.
+
+![brush_size](https://cloud.githubusercontent.com/assets/15741729/16808092/b625b628-4923-11e6-99d5-0bc40a0a92a4.png)
+
 #### Planets view
 Main editor. For showing and editing model state. Available actions in left top of view:
 
-|Title | Action|
-|------|------------|
-| Color| Enable/Disable drawing on planet's texture|
+|        Title| Action|
+|-------------|-------|
+|        Color| Enable/Disable drawing on planet's texture|
 | Change color| Pick color using palette|
-| Brush size| Change drawing brush size|
+|   Brush size| Change drawing brush size|
+|         Grid| Show/Hide triangles grid|
+|         Mesh| Show/Hide mesh|
 
-![planets_view](https://cloud.githubusercontent.com/assets/15741729/16807525/79bf572c-4921-11e6-81df-881e284c8b96.png)
+| Mesh| Mesh & Grid| Grid|
+|---|---|---|
+|![planets_view](https://cloud.githubusercontent.com/assets/15741729/16807525/79bf572c-4921-11e6-81df-881e284c8b96.png)|![planets_view_with_grid](https://cloud.githubusercontent.com/assets/15741729/16808186/2184c72e-4924-11e6-9127-18c28c2e1a1b.png)|![planets_view_wo_mesh](https://cloud.githubusercontent.com/assets/15741729/16808252/68828bfc-4924-11e6-816c-152dc51136bb.png)
+
+
+
+
 
 
