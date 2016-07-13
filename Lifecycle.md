@@ -39,6 +39,11 @@ Update: 2016.07.13
 * Drawing on icosphere via textures.
 
 ### What is not done
+* Buttons layout.  
+Current stack-type actions view allows freeze this activity until is not a lot of buttons.
+* Saving/Loading models.
+* Speedup icosphere extension.
+* Terrain manipulations.
 
 ### Plans
 - [ ] Remove drawing artifacts.
