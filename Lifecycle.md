@@ -50,5 +50,12 @@ Current stack-type actions view allows freeze this activity until is not a lot o
 - [ ] ![](https://img.shields.io/badge/-act-orange.svg) Saving/Loading model using internal editor file format.
 - [ ] ![](https://img.shields.io/badge/-act-orange.svg) Speedup icosphere building (> 3 splits) or add usage with prebuilt mesh.
 - [ ] Remove drawing artifacts.
-- [ ] Experiments with camera. Try change "look at" point when camera nearer/farther to planet.
 - [ ] Speedup drawing on large textures (starts from 1024x512).
+- [ ] Add metrics view: fps, number of vertices/trianlges, texture data, model size after saving.
+- [ ] Add hotkeys support.
+- [ ] Experiments with camera. Try change "look at" point when camera nearer/farther to planet.
+- [ ] Think about objects adding. For example, grass.
+
+**Issues:**  
+Drawing artifacts, [#18](/dkurtaev/planets_factory/issues/18).  
+Hotkeys, [#20](/dkurtaev/planets_factory/issues/20).
