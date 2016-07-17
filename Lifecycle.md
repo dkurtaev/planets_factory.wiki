@@ -74,3 +74,5 @@ Update: 2016.07.17
 ### What is not done
 * :snowflake: External model format saving.  
 Frozen until the time when starts main project.
+* :snowflake: Model's file size after saving
+Meaningful for external file format.
