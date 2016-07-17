@@ -6,7 +6,7 @@ Target lifecycle statuses:
 | Check|![](https://img.shields.io/badge/status-check-yellow.svg?style=plastic)| Check what is done, what not. Why is not?|
 | Act|![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)| Use results from Check step for correcting plans.
 | Plan| ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)| Make new plans to the future. Think that next lifecycle iteration is a new life of your project.|
-Current state: ![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)
+Current state: ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)
 
 ***
 
@@ -84,6 +84,9 @@ Meaningful for external file format.
 - [ ] ![](https://img.shields.io/badge/-act-orange.svg) Backtrace for undoing changes.
 - [ ] Grass objects adding.
 - [ ] Update [Features](/dkurtaev/planets_factory/wiki/Features) page with actual interface and usage.
+- [ ] Underlighting for model manipulators (vertices mover and texture colorizer).
+- [ ] Sun glow object. Day/night planet shading.
+- [ ] Think about clouds/water objects.
 
 **Issues:**  
 Hotkeys, backtrace, [#20](/dkurtaev/planets_factory/issues/20).  
