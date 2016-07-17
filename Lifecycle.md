@@ -86,5 +86,5 @@ Meaningful for external file format.
 - [ ] Update [Features](/dkurtaev/planets_factory/wiki/Features) page with actual interface and usage.
 
 **Issues:**  
-Hotkeys, backtrace, [#20](/dkurtaev/planets_factory/issues/20).
+Hotkeys, backtrace, [#20](/dkurtaev/planets_factory/issues/20).  
 Grass objects, [#32](/dkurtaev/planets_factory/issues/32).
