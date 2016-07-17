@@ -39,23 +39,37 @@ Update: 2016.07.13
 * Drawing on icosphere via textures.
 
 ### What is not done
-* Buttons layout.  
+* :snowflake: Buttons layout.  
 Current stack-type actions view allows freeze this activity until is not a lot of buttons.
 * Saving/Loading models.
 * Speedup icosphere extension.
 * Terrain manipulations.
 
 ### Plans
-- [ ] ![](https://img.shields.io/badge/2-act-orange.svg) Terrain manipulations as vertices moving by icosphere normal
-- [ ] ![](https://img.shields.io/badge/-act-orange.svg) Saving/Loading model using internal editor file format.
+- [x] ![](https://img.shields.io/badge/2-act-orange.svg) Terrain manipulations as vertices moving by icosphere normal
+- [x] ![](https://img.shields.io/badge/-act-orange.svg) Saving/Loading model using internal editor file format.
 - [ ] ![](https://img.shields.io/badge/-act-orange.svg) Speedup icosphere building (> 3 splits) or add usage with prebuilt mesh.
-- [ ] Remove drawing artifacts.
-- [ ] Speedup drawing on large textures (starts from 1024x512).
-- [ ] Add metrics view: fps, number of vertices/trianlges, texture data, model size after saving.
-- [ ] Add hotkeys support.
+- [x] Remove drawing artifacts.
+- [x] Speedup drawing on large textures (starts from 1024x512).
+- [x] Add metrics view: fps, number of vertices/trianlges, texture data, model size after saving.
+- [x] Add hotkeys support.
 - [ ] Experiments with camera. Try change "look at" point when camera nearer/farther to planet.
 - [ ] Think about objects adding. For example, grass.
 
 **Issues:**  
 Drawing artifacts, [#18](/dkurtaev/planets_factory/issues/18).  
 Hotkeys, [#20](/dkurtaev/planets_factory/issues/20).
+
+***
+
+Update: 2016.07.17
+### What is done
+* Terrain up/down manipulations
+* Saving vertices data for restoring model state between sessions.
+* Simplified texture drawing. Removed artifacts.
+* Added metrics view. PR [#22](https://github.com/dkurtaev/planets_factory/pull/22).
+* Console view for receiving text commands and shortcuts from user.
+
+### What is not done
+* :snowflake: External model format saving.  
+Frozen until the time when starts main project.
