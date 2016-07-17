@@ -6,7 +6,7 @@ Target lifecycle statuses:
 | Check|![](https://img.shields.io/badge/status-check-yellow.svg?style=plastic)| Check what is done, what not. Why is not?|
 | Act|![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)| Use results from Check step for correcting plans.
 | Plan| ![](https://img.shields.io/badge/status-plan-blue.svg?style=plastic)| Make new plans to the future. Think that next lifecycle iteration is a new life of your project.|
-Current state: ![](https://img.shields.io/badge/status-check-yellow.svg?style=plastic)
+Current state: ![](https://img.shields.io/badge/status-act-orange.svg?style=plastic)
 
 ***
 
@@ -77,3 +77,14 @@ Frozen until the time when starts main project.
 * :snowflake: Model's file size after saving.  
 Meaningful for external file format.
 * ```Ctrl```+```z``` for undoing changes.
+
+### Plans
+- [ ] ![](https://img.shields.io/badge/2-act-orange.svg) Speedup icosphere building (4 splits).
+- [ ] ![](https://img.shields.io/badge/-act-orange.svg) Experiments with camera. Try change "look at" point when camera nearer/farther to planet.
+- [ ] ![](https://img.shields.io/badge/-act-orange.svg) Backtrace for undoing changes.
+- [ ] Grass objects adding.
+- [ ] Update [Features](/dkurtaev/planets_factory/wiki/Features) page with actual interface and usage.
+
+**Issues:**  
+Hotkeys, backtrace, [#20](/dkurtaev/planets_factory/issues/20).
+Grass objects, [#32](/dkurtaev/planets_factory/issues/32).
