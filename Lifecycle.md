@@ -69,6 +69,7 @@ Update: 2016.07.17
 * Simplified texture drawing. Removed artifacts.
 * Added metrics view. PR [#22](https://github.com/dkurtaev/planets_factory/pull/22).
 * Console view for receiving text commands and shortcuts from user.
+* Explicitly triangulated mesh.
 
 ### What is not done
 * :snowflake: External model format saving.  
