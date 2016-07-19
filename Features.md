@@ -52,3 +52,9 @@ Move mouse with pressed left button for drawing (check that "Color" action is en
 
 Enable "Terrain up" or "Terrain down" button for terrain manipulations. Press left mouse button for action.  
 ![](https://cloud.githubusercontent.com/assets/15741729/16944892/430812f8-4dab-11e6-81ca-b64e57520b48.png)
+
+For saving or loading models, enter corresponding commands into console (just starts writing):  
+```
+save ./model.my
+load ./model.my
+```
