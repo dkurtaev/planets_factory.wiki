@@ -1,0 +1,7 @@
+Store plans and ideas that not critical for lifecycle yet.
+
+:snowflake: Buttons layout, [link](https://github.com/dkurtaev/planets_factory/issues/33#issuecomment-233181733).  
+:snowflake: External model format saving, [link](https://github.com/dkurtaev/planets_factory/issues/33#issuecomment-233181886).  
+:snowflake: Model's file size after saving, [link](https://github.com/dkurtaev/planets_factory/issues/33#issuecomment-233181886).  
+:snowflake: Camera direction changes. Try change "look at" point when camera nearer/farther to planet. [link]  
+:snowflake: Think about clouds/water objects. [link]
