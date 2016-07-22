@@ -7,3 +7,4 @@ Store plans and ideas that not critical for lifecycle yet.
 :snowflake: Think about clouds/water objects. [link](https://github.com/dkurtaev/planets_factory/issues/33#issuecomment-234570620)  
 :snowflake: Sun glow object.  
 :snowflake: For external saving save only norms (texture coordinates and vertices direction same for each icosphere with same number of splits)
+TLP: Initial planets opens randomly.
